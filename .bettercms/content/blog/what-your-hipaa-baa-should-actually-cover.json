@@ -1,0 +1,309 @@
+{
+  "id": "NZV34C8itoEydwAbuGiYZ",
+  "model": "blog",
+  "slug": "what-your-hipaa-baa-should-actually-cover",
+  "locale": null,
+  "data": {
+    "body": {
+      "html": "<p>A Business Associate Agreement is the contract that makes a vendor responsible for protecting your patients’ health information. Most BAAs are copied from a template, and most of them say very little about how an AI vendor actually handles data.</p><h2 id=\"start-with-what-is-in-scope\">Start with what is in scope</h2><p>The BAA should name every kind of PHI the vendor touches. For a phone agent, that is more than you might think.</p><ul><li>Call audio, recordings and transcripts</li><li>Booking details written into your EHR</li><li>Text messages and web chats with patients</li><li>Summaries and notes created for your staff</li></ul><h2 id=\"ask-how-models-use-your-data\">Ask how models use your data</h2><p>This is the question most templates skip. Get it in writing that your data is not used to train models for other customers, and find out whether any outside AI provider sees it.</p><div class=\"bcms-block\" data-bcms-schema-key=\"builtin:site\"></div><h2 id=\"sub-processors-and-where-data-lives\">Sub-processors and where data lives</h2><p>Every company that handles your data on the vendor’s behalf must be bound by the same terms. Ask for the list, and ask to be told before it changes.</p><ul><li>A current list of sub-processors with what each one does</li><li>Notice before a new sub-processor is added</li><li>Data stored in the US, encrypted in transit and at rest</li></ul><h2 id=\"breaches-and-the-end-of-the-contract\">Breaches and the end of the contract</h2><p>Check how fast the vendor must tell you about a breach – shorter than the legal maximum is better – and what happens to your data when you leave. You should be able to export it, and get written confirmation once it is deleted.</p><h2 id=\"a-short-checklist\">A short checklist</h2><p>Before you sign, make sure you can answer yes to each of these: PHI types are listed, training use is ruled out, sub-processors are named, breach notice is in days not weeks, and deletion is confirmed in writing.</p>",
+      "value": [
+        {
+          "_key": "5Ra2YVTeDf3U",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PFkjVQ6wEQ4e",
+              "text": "A Business Associate Agreement is the contract that makes a vendor responsible for protecting your patients’ health information. Most BAAs are copied from a template, and most of them say very little about how an AI vendor actually handles data.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "bVwleHGDXEn1",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "u7j7DFhMQ5eT",
+              "text": "Start with what is in scope",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "oB8kHzyzwr0p",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "n1Tg9t3VCuGu",
+              "text": "The BAA should name every kind of PHI the vendor touches. For a phone agent, that is more than you might think.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "sNoH9XTRTa2H",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GKncSzNT3fW1",
+              "text": "Call audio, recordings and transcripts",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "IfZ2QKjG8drc",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "laLu3wvvpLT8",
+              "text": "Booking details written into your EHR",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "d6gQGuZJDQ9k",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "33UDEk2kgVHh",
+              "text": "Text messages and web chats with patients",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "DwsG3SFueGg6",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ndPANLIf5gPO",
+              "text": "Summaries and notes created for your staff",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "7Cq4gRkVb2VC",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "75lOUphZ0zzv",
+              "text": "Ask how models use your data",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "LQPevEpfficp",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "AzZgCMGjGFLm",
+              "text": "This is the question most templates skip. Get it in writing that your data is not used to train models for other customers, and find out whether any outside AI provider sees it.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "hEmDD4GlfZZ2",
+          "_type": "bcmsBlock",
+          "fields": {
+            "source": "<Quote cite=\"Privacy officer, multi-site orthopaedic group\">“The training clause was the first thing we checked. If a vendor can’t answer it clearly, we stop there.”</Quote>"
+          },
+          "schemaKey": "builtin:site",
+          "schemaLabel": "Quote"
+        },
+        {
+          "_key": "5FP9FhW3C3wR",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "h59Fvl8dFXB0",
+              "text": "Sub-processors and where data lives",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "MGwDuI6YHCfn",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "S6AvUOp4jCdC",
+              "text": "Every company that handles your data on the vendor’s behalf must be bound by the same terms. Ask for the list, and ask to be told before it changes.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Epetud3fHihk",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GQXPGXPPliaM",
+              "text": "A current list of sub-processors with what each one does",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "LYpMljG4pt1o",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "I3b10lK4hVGm",
+              "text": "Notice before a new sub-processor is added",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "lcmUgeK1eN1A",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "sWcgoowiKIP9",
+              "text": "Data stored in the US, encrypted in transit and at rest",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "tYijxzjBzPoa",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "ZgNlNpPQyFP0",
+              "text": "Breaches and the end of the contract",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "X6evI5QIiLCn",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "iXJjFF2G61ns",
+              "text": "Check how fast the vendor must tell you about a breach – shorter than the legal maximum is better – and what happens to your data when you leave. You should be able to export it, and get written confirmation once it is deleted.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "m1kn6gjLFGYU",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "qAowqOf6L08v",
+              "text": "A short checklist",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "0xsFsHF6I6FQ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4D7Hi7D11tfN",
+              "text": "Before you sign, make sure you can answer yes to each of these: PHI types are listed, training use is ruled out, sub-processors are named, breach notice is in days not weeks, and deletion is confirmed in writing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "date": "2026-10-21",
+    "tags": [
+      "Compliance",
+      "HIPAA",
+      "Security"
+    ],
+    "image": "../../assets/images/blog/what-your-hipaa-baa-should-actually-cover.png",
+    "title": "What your HIPAA BAA should actually cover",
+    "author": {
+      "nonRepeatable": {
+        "bio": "Aisha runs privacy and compliance at Halden and reviews every customer BAA herself.",
+        "name": "Aisha Rahman",
+        "role": "Privacy & Compliance Lead"
+      }
+    },
+    "excerpt": "A plain-English checklist for privacy officers reviewing an AI vendor.",
+    "category": "Compliance",
+    "imageAlt": "A clinician talking with a patient in an exam room",
+    "subtitle": "A plain-English checklist for privacy officers reviewing an AI vendor – what to ask, what to look for and what to push back on.",
+    "readingTime": "7 min read"
+  }
+}
