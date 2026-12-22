@@ -16,6 +16,6 @@ const heroPosts = featured.length === 2 ? featured : posts.slice(0, 2);
 <BaseLayout title={blogPage.seo.title} description={blogPage.seo.description}>
   <BlogHero posts={heroPosts} />
   <BlogPosts posts={posts} />
-  <CtaBand />
+  <CtaBand data-bcms-block="closing-cta" />
   <TextEffects />
 </BaseLayout>
