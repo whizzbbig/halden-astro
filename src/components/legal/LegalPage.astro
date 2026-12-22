@@ -11,6 +11,8 @@ import { legalMdx } from "./index";
 
 interface Props {
   entry: CollectionEntry<"legal">;
+  /** How BetterCMS reads the text: one rich text, or a field per block. */
+  "data-bcms-prose": "body" | "fields";
 }
 
 /**
@@ -58,7 +60,7 @@ const sections = headings.filter((h) => h.depth === 2);
           </nav>
         )
       }
-      <article data-bcms-prose="body" class="min-w-0 lg:w-[760px]">
+      <article data-bcms-prose={Astro.props["data-bcms-prose"]} class="min-w-0 lg:w-[760px]">
         <Content components={legalMdx} />
       </article>
     </Container>
