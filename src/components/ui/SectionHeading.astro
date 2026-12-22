@@ -38,7 +38,7 @@ const {
 const light = theme === "light";
 ---
 
-<div class={cn("flex flex-col", align === "center" ? "items-center text-center" : "items-start", className)}>
+<div data-bcms-prose="fields" class={cn("flex flex-col", align === "center" ? "items-center text-center" : "items-start", className)}>
   {eyebrow && <Eyebrow {...eyebrow} theme={theme} class="mb-5" />}
   <Tag class={cn("font-medium whitespace-pre-line text-balance", size === "h1" ? "text-h1" : "text-h2", light ? "text-canvas" : "text-ink")}>
     {title}{titleMuted && <span class={light ? "text-white/60" : "text-muted"}>{titleMuted}</span>}
