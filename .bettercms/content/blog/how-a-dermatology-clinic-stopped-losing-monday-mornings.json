@@ -1,0 +1,258 @@
+{
+  "id": "BUbMHxUCwu1fEwTFMBQcl",
+  "model": "blog",
+  "slug": "how-a-dermatology-clinic-stopped-losing-monday-mornings",
+  "locale": null,
+  "data": {
+    "body": {
+      "html": "<p>Every Monday at 8 a.m., Brightwater’s phones lit up. Weekend voicemails, new bookings and refill requests all landed at once, and two front-desk staff could only answer one call at a time.</p><h2 id=\"the-monday-problem\">The Monday problem</h2><p>By 10 a.m. the voicemail box was full. Patients who couldn’t get through booked elsewhere, and the team spent the afternoon calling people back instead of helping the people in front of them.</p><div class=\"bcms-block\" data-bcms-schema-key=\"builtin:site\"></div><h2 id=\"what-we-set-up\">What we set up</h2><p>In the first week our team connected Halden to their EHR, loaded provider schedules and visit types, and wrote scripts with the practice manager.</p><ul><li>Answer every call in one ring, 24/7</li><li>Book new and returning patients straight into the EHR</li><li>Send sensitive or clinical calls to staff with a summary</li><li>Text a confirmation after every booking</li></ul><h2 id=\"the-rules-that-mattered\">The rules that mattered</h2><p>The biggest win wasn’t the AI. It was deciding up front which calls should always go to a person: new symptoms, billing disputes and anything about a minor.</p><h2 id=\"results-after-one-week\">Results after one week</h2><div class=\"bcms-block\" data-bcms-schema-key=\"builtin:site\"></div><h2 id=\"what-to-copy\">What to copy</h2><p>Start with your busiest hour, not your whole week. Write the hand-off rules before the scripts. And review ten real calls every Friday for the first month.</p>",
+      "value": [
+        {
+          "_key": "MmWb9MLwRtbj",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WL7KyY7sH4gK",
+              "text": "Every Monday at 8 a.m., Brightwater’s phones lit up. Weekend voicemails, new bookings and refill requests all landed at once, and two front-desk staff could only answer one call at a time.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "f5eHQdyOtpHu",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "dDl7SAfzxb42",
+              "text": "The Monday problem",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "IucPeFdpZj5O",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "5VNkWUFDqS5v",
+              "text": "By 10 a.m. the voicemail box was full. Patients who couldn’t get through booked elsewhere, and the team spent the afternoon calling people back instead of helping the people in front of them.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "moIGcThylasN",
+          "_type": "bcmsBlock",
+          "fields": {
+            "source": "<Quote cite=\"Dr. Lena Ortiz, Brightwater Dermatology\">“Our voicemail went quiet in the first week. Patients get booked while they’re still on the phone.”</Quote>"
+          },
+          "schemaKey": "builtin:site",
+          "schemaLabel": "Quote"
+        },
+        {
+          "_key": "3gtLZyVMZLPh",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "cs525a9NmnUD",
+              "text": "What we set up",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "4RfVljwYLJug",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "uqGeJmbyTr16",
+              "text": "In the first week our team connected Halden to their EHR, loaded provider schedules and visit types, and wrote scripts with the practice manager.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "AZbSN67fLgIm",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "W325z6F9LZHW",
+              "text": "Answer every call in one ring, 24/7",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "jY2P5YfW9BmI",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "lyS66VNHg3M7",
+              "text": "Book new and returning patients straight into the EHR",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "UoLFBfkyO9N0",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Rz698Kod3zJK",
+              "text": "Send sensitive or clinical calls to staff with a summary",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "S7NNCJcqrGif",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "8C3UYuohxfr8",
+              "text": "Text a confirmation after every booking",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": []
+        },
+        {
+          "_key": "Z7WIZnXPzklz",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "Yb0VmfXqLBzN",
+              "text": "The rules that mattered",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "c8FO9Rq5fcZ2",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "XC8d1iDDZJTz",
+              "text": "The biggest win wasn’t the AI. It was deciding up front which calls should always go to a person: new symptoms, billing disputes and anything about a minor.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "Z6oEWLjEuvwc",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "47Dpk5LSnLkn",
+              "text": "Results after one week",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "07C90dx5CbkZ",
+          "_type": "bcmsBlock",
+          "fields": {
+            "source": "<Stats\n  items={[\n    { value: \"0\", label: \"voicemails on Monday\" },\n    { value: \"94%\", label: \"calls handled end to end\" },\n    { value: \"38\", label: \"new bookings in week one\" },\n  ]}\n/>"
+          },
+          "schemaKey": "builtin:site",
+          "schemaLabel": "Stats"
+        },
+        {
+          "_key": "cQp4230WNljE",
+          "_type": "block",
+          "style": "h2",
+          "children": [
+            {
+              "_key": "BzmYa4lpYHJ7",
+              "text": "What to copy",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "us50F29iCgcg",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "EVh6d1lnBDha",
+              "text": "Start with your busiest hour, not your whole week. Write the hand-off rules before the scripts. And review ten real calls every Friday for the first month.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "date": "2026-11-04",
+    "tags": [
+      "Playbook",
+      "Dermatology",
+      "Scheduling"
+    ],
+    "image": "../../assets/images/blog/how-a-dermatology-clinic-stopped-losing-monday-mornings.png",
+    "title": "How a dermatology clinic stopped losing Monday mornings",
+    "author": {
+      "nonRepeatable": {
+        "bio": "Priya leads clinical onboarding at Halden and has set up the agent for more than 200 clinics.",
+        "name": "Priya Shah",
+        "role": "Head of Clinical",
+        "avatar": "../../assets/images/blog/avatar-priya-shah.png"
+      }
+    },
+    "excerpt": "Brightwater cut voicemail to zero in one week with after-hours AI answering.",
+    "category": "Playbooks",
+    "featured": true,
+    "imageAlt": "A doctor showing a patient a tablet in a bright clinic room",
+    "subtitle": "Brightwater Dermatology cut voicemail to zero in one week. Here’s the exact setup, scripts and rules they used.",
+    "readingTime": "6 min read"
+  }
+}
