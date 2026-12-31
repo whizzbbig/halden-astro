@@ -16,7 +16,8 @@
 export const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function countUp(el: HTMLElement) {
-  const target = el.dataset.count ?? el.textContent ?? "";
+  // The element's own text first: an edited number must not be drawn over by the one the build wrote.
+  const target = el.textContent?.trim() || el.dataset.count || "";
   const match = target.match(/^(\D*)([\d,.]+)(.*)$/);
   if (!match || reduceMotion()) return;
   const [, prefix, digits, suffix] = match;
