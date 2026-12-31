@@ -30,7 +30,7 @@ const light = theme === "light";
 const lines = (text: string) => text.split("\n");
 ---
 
-<div class={cn("flex flex-col items-center text-center", className)}>
+<div data-bcms-prose="fields" class={cn("flex flex-col items-center text-center", className)}>
   <Eyebrow {...eyebrow} theme={theme} class={gap === "sm" ? "mb-3" : "mb-4"} />
   <h2 id={id} class={cn("text-h1 font-medium text-balance", light ? "text-white" : "text-ink")} data-split="chars">
     {lines(title).map((line, i) => (i ? [" ", <br />, line] : line))}

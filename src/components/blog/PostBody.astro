@@ -24,7 +24,7 @@ const { tags } = post.data;
   <Container class="flex flex-col gap-10 lg:flex-row lg:gap-24">
     <PostAside post={post} url={url} headings={headings} />
     <div class="flex min-w-0 flex-col gap-6 lg:w-[760px]">
-      <div class="flex flex-col gap-6">
+      <div data-bcms-prose="body" class="flex flex-col gap-6">
         <slot />
       </div>
       {
